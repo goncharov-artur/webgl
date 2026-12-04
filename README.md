@@ -1,4 +1,4 @@
-# Artur Smirnov — real-time 3D for the browser
+# Artur Goncharov — real-time 3D for the browser
 
 **Live: [smirnov-artur.github.io/webgl](https://smirnov-artur.github.io/webgl/)**
 
@@ -87,6 +87,6 @@ experiments, compute-shader particles.
 
 Contract work, from a single tool to a full site.
 
-- Telegram — [@smirnovarturr](https://t.me/smirnovarturr)
+- Telegram — [@goncharovarturr](https://t.me/goncharovarturr)
 - Email — paladei702@gmail.com
 - Portfolio — [smirnov-artur.github.io/works/en](https://smirnov-artur.github.io/works/en)
