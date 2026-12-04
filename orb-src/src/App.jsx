@@ -218,11 +218,11 @@ export default function App() {
       </div>
 
       <footer className="foot">
-        <a href="https://github.com/smirnov-artur/webgl/tree/main/orb-src" rel="noopener">
+        <a href="https://github.com/goncharov-artur/webgl/tree/main/orb-src" rel="noopener">
           source
         </a>
         <span className="dot" />
-        <a href="https://smirnov-artur.github.io/webgl/" rel="noopener">
+        <a href="https://goncharov-artur.github.io/webgl/" rel="noopener">
           artur smirnov
         </a>
         {isMobile() ? null : <span className="hint">move the cursor</span>}

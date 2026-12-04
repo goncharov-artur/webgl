@@ -3,7 +3,7 @@
 A lo-fi window scene built the way a matte-painted shot is built: flat layers,
 projected from one fixed viewpoint, with a live camera that moves away from it.
 
-**Live:** https://smirnov-artur.github.io/webgl/lofi/
+**Live:** https://goncharov-artur.github.io/webgl/lofi/
 
 ```
 ?tier=low|medium|high   start on a given quality tier

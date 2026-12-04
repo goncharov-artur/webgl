@@ -4,7 +4,7 @@ An audio-reactive orb for a voice-agent widget. One React Three Fiber
 component, one hand-written GLSL material, no `MeshTransmissionMaterial` and no
 post-processing chain.
 
-**Live:** https://smirnov-artur.github.io/webgl/orb/
+**Live:** https://goncharov-artur.github.io/webgl/orb/
 
 ```
 ?tier=low|medium|high   start on a given quality tier

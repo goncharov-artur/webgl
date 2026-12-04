@@ -1,6 +1,6 @@
 # Artur Goncharov — real-time 3D for the browser
 
-**Live: [smirnov-artur.github.io/webgl](https://smirnov-artur.github.io/webgl/)**
+**Live: [goncharov-artur.github.io/webgl](https://goncharov-artur.github.io/webgl/)**
 
 Three.js and hand-written GLSL: 3D product configurators, engineering calculators, and
 interactive sites. Available for contract work — Moscow, UTC+3.
@@ -19,12 +19,12 @@ and costing read the same numbers and therefore cannot drift apart.
 
 | | |
 |---|---|
-| **[Ventprom](https://smirnov-artur.github.io/webgl/case/ventprom)** | Parametric duct-fitting configurator for a ventilation manufacturer. Width, height and length in; blank development, sheet area, weight and an indicative price out. The formulas sit under the tool on purpose. |
-| **[Standes](https://smirnov-artur.github.io/webgl/case/standes)** | Shelving configurator. Bay count, heights and loads drive the drawing and the take-off. |
+| **[Ventprom](https://goncharov-artur.github.io/webgl/case/ventprom)** | Parametric duct-fitting configurator for a ventilation manufacturer. Width, height and length in; blank development, sheet area, weight and an indicative price out. The formulas sit under the tool on purpose. |
+| **[Standes](https://goncharov-artur.github.io/webgl/case/standes)** | Shelving configurator. Bay count, heights and loads drive the drawing and the take-off. |
 
 ## Graded Gyroid — a lattice with zero bytes of geometry
 
-**[smirnov-artur.github.io/webgl/lattice](https://smirnov-artur.github.io/webgl/lattice/)**
+**[goncharov-artur.github.io/webgl/lattice](https://goncharov-artur.github.io/webgl/lattice/)**
 
 There is no model file on that page. No mesh, no texture, no `.glb`, no HDR environment map.
 The object is a signed distance field sphere-traced per pixel — a graded gyroid, the
@@ -49,7 +49,7 @@ was never a fixed model to violate. Written up in full:
 
 ## Late Shift
 
-**[smirnov-artur.github.io/webgl/lofi](https://smirnov-artur.github.io/webgl/lofi/)**
+**[goncharov-artur.github.io/webgl/lofi](https://goncharov-artur.github.io/webgl/lofi/)**
 
 A window onto a city at dusk. The parallax is the projection itself rather than layers nudged
 at different speeds: five planes are camera-mapped from a single fixed viewpoint, so moving the
@@ -78,7 +78,7 @@ each a self-contained page pairing a WebGL hero with a real layout.
 Deployed by GitHub Pages from `main` at the repository root. `.nojekyll` is present so
 directories beginning with `_` are never filtered.
 
-Related: **[smirnov-artur/lab](https://github.com/smirnov-artur/lab)** — WebGPU and TSL
+Related: **[goncharov-artur/lab](https://github.com/goncharov-artur/lab)** — WebGPU and TSL
 experiments, compute-shader particles.
 
 ---
@@ -89,4 +89,4 @@ Contract work, from a single tool to a full site.
 
 - Telegram — [@goncharovarturr](https://t.me/goncharovarturr)
 - Email — paladei702@gmail.com
-- Portfolio — [smirnov-artur.github.io/works/en](https://smirnov-artur.github.io/works/en)
+- Portfolio — [goncharov-artur.github.io/works/en](https://goncharov-artur.github.io/works/en)

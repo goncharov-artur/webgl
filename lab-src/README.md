@@ -4,7 +4,7 @@
 the simulation written in TSL and dispatched as a compute pass over storage
 buffers.
 
-**Live:** https://smirnov-artur.github.io/webgl/lab/
+**Live:** https://goncharov-artur.github.io/webgl/lab/
 
 ```
 ?webgl        force the WebGL2 fallback (to compare the two on one machine)

@@ -232,11 +232,11 @@ export default function App() {
       </div>
 
       <footer className="foot">
-        <a href="https://github.com/smirnov-artur/webgl/tree/main/lofi-src" rel="noopener">
+        <a href="https://github.com/goncharov-artur/webgl/tree/main/lofi-src" rel="noopener">
           source
         </a>
         <span className="dot" />
-        <a href="https://smirnov-artur.github.io/webgl/" rel="noopener">
+        <a href="https://goncharov-artur.github.io/webgl/" rel="noopener">
           artur smirnov
         </a>
         <span className="hint">{isMobile() ? 'drag to move' : 'move the cursor · scroll'}</span>
